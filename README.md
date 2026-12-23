@@ -1,4 +1,4 @@
-# Hi there, I'm Luan but you can call me Theodore or just Theo
+# Hi there! I'm Luan, though you can call me Theodore or just Theo.
 
 I'm a technology student with a strong foundation in programming logic and robotics, currently focused on building solid software development skills.
 
