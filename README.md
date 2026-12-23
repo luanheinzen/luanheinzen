@@ -1,7 +1,6 @@
 # Hi there! I'm Luan, though you can call me Theodore or just Theo.
 
-I'm a technology student with a strong foundation in programming logic and robotics, currently focused on building solid software development skills.
-
+I'm a high school student and technology learner with hands-on experience in programming logic and robotics, currently focused on building practical software development skills.
 ---
 
 ### Currently Learning
