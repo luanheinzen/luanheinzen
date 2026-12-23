@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Luan (Theodore) 👋
 
-<!--
-**luanheinzen/luanheinzen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a technology student with a strong foundation in programming logic and robotics, currently focused on building solid software development skills.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Learning
+- **CS50P** — Introduction to Programming with Python (Harvard)
+- **freeCodeCamp** — Hands-on coding exercises and web development fundamentals
+- **Git & GitHub** — Version control and project documentation
+
+### 🛠️ Tech & Focus Areas
+| Area | Focus |
+| :--- | :--- |
+| **Languages** | Python (in progress), Logic & Algorithms |
+| **Tools** | Git, GitHub, VS Code |
+| **Interests** | Systems Development, Robotics, Automation |
+
+### 🏆 Achievements & Certifications
+- **OBR 2026 (Brazilian Robotics Olympiad)** — Rescue Modality
+  - Regional Norte Stage (Araquari, SC)
+  - State Stage (Chapecó, SC)
+- **Robotics Course (24h)** — NOVALE HUB / Jaraguá do Sul Dept. of Education (2022)
+- **Hour of Code (Minecraft)** — Code.org (4 Certificates in Computer Science Fundamentals)
+
+### 📫 Connect with Me
+- **LinkedIn:** [Luan Krause Heinzen](https://www.linkedin.com/in/luan-krause-heinzen-231903366)
+- **GitHub:** [@luanheinzen](https://github.com/luanheinzen)
